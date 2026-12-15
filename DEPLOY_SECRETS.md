@@ -81,7 +81,7 @@ openssl rand -base64 32
 
 ### Mercado Pago
 ```
-MERCADOPAGO_ACCESS_TOKEN=TEST-1234567890-123456-abcdef...
+MERCADOPAGO_ACCESS_TOKEN=
 ```
 
 **Como obter:**

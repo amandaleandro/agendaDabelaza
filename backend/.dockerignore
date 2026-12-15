@@ -13,3 +13,8 @@ yarn-error.log*
 *.swp
 *.swo
 .env
+
+# Exclude runtime session state and all local environment variants
+.baileys_auth/
+**/.baileys_auth/
+.env.*

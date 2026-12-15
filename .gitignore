@@ -59,3 +59,11 @@ Thumbs.db
 *.tmp
 *~
 .env.production.local
+
+# Keep environment credentials local; commit only templates
+.env.*
+!.env.example
+!.env.*.example
+
+# Runtime WhatsApp session state (never commit)
+.baileys_auth/

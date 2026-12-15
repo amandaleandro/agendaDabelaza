@@ -33,7 +33,7 @@ Edite o arquivo `/backend/.env`:
 
 ```env
 # Mercado Pago - Credenciais de Teste
-MERCADOPAGO_ACCESS_TOKEN="TEST-1234567890-123456-abcdef1234567890abcdef1234567890-123456789"
+MERCADOPAGO_ACCESS_TOKEN=
 MERCADOPAGO_PUBLIC_KEY="TEST-abcd1234-5678-90ef-ghij-klmnopqrstuv"
 MERCADOPAGO_WEBHOOK_URL="https://seu-dominio.com/api/webhooks/mercadopago"
 ```
